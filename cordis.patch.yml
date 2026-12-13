@@ -1,0 +1,6 @@
+- insert:
+    - id: chibaifan-pet-bridge
+      name: '@local/chibaifan-dsh-bridge'
+      config:
+        sessionPrefix: pet-chat
+        maxTokens: 1200

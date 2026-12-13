@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "吃白饭桌宠桥",
+    "description": "让右下角的吃白饭桌宠连上 DSH：可以聊天、设置说话风格，并把拿不准的商品候选交给 DSH 分析。只在本机 127.0.0.1 上提供接口，需要 token。",
+    "detail": "docs/DETAIL.md"
+  }
+}

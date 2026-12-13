@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chibaifan pet bridge",
+    "description": "Connects the Chibaifan desktop pet to DSH for chat, tone customization, and shopping-candidate analysis. The bridge listens on 127.0.0.1 only and requires a token.",
+    "detail": "docs/DETAIL.md"
+  }
+}
